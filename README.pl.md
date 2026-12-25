@@ -1,7 +1,14 @@
-# SYMBIOSIS · Observatory
+# SYMBIOSIS
 
-**Dziesięć lat od pytania do działającej symulacji świata**  
-Niezależne badania · Mieczysław Kusowski · [English](README.md)
+Niezależny projekt badawczy · Mieczysław Kusowski · [English](README.md)
+
+**Co zostaje po jednym pokoleniu w decyzjach następnego?**
+
+W projekcie SYMBIOSIS buduję symulacje świata, żeby obserwować, jak doświadczenie jednej osoby może zmienić życie kolejnych pokoleń. Zaczynam od roku zero. Śledzę, gdzie mieszkańcy szukają zasobów, czego uczą się od siebie i które z ich odkryć z czasem znikają.
+
+W **World 0** mogę prześledzić losy grup przez tysiące lat. W **World 1** mogę zatrzymać się przy jednej decyzji i sprawdzić, co mieszkaniec wiedział, zanim ją podjął.
+
+## Dziesięć lat od pytania do działającej symulacji świata
 
 Dziesięć lat temu przyszło mi do głowy pewne pytanie.
 
@@ -9,13 +16,13 @@ Dziesięć lat temu przyszło mi do głowy pewne pytanie.
 
 Przez lata to było moje „co, gdyby?”. Obserwowałem, jak ludzie uczą się od siebie, i zastanawiałem się, ile z tego, co dziś robimy, ma swój początek w doświadczeniu kogoś, kogo dawno już nie ma. Chciałem móc zobaczyć, jak to się wszystko zaczęło.
 
-## Na czym utknąłem
+### Na czym utknąłem
 
 Chciałem zacząć od roku zero i obserwować pokolenie po pokoleniu. Wyobraźmy sobie, że ktoś znajduje krótszą drogę do wody. Czy jego wnuki nadal będą nią chodzić, nawet jeśli nie będą miały pojęcia, kto ją odkrył?
 
 Brakowało mi mocy obliczeniowej. Programy, do których miałem dostęp, były za wolne na skalę, jaką sobie wyobrażałem. Nawet gdybym miał szybszy komputer, pozostawał problem algorytmów. Jak zapisać to, co zapamiętał jeden mieszkaniec? Jak jego doświadczenie może wpłynąć na decyzję drugiego? Przez lata wracałem do tych pytań.
 
-## Dwa lata temu zacząłem budować
+### Dwa lata temu zacząłem budować
 
 Zacząłem od prostych symulacji. Mogłem już obserwować spotkanie dwóch mieszkańców. Potem chciałem wrócić w to samo miejsce sto lat później, odnaleźć drogę, którą szli, i cofnąć się w czasie, żeby sprawdzić, skąd znają ją inni. Potrzebowałem historii świata, którą da się prześledzić zarówno z perspektywy całej populacji, jak i jednego życia.
 
@@ -44,16 +51,21 @@ Czuję, że jestem bliżej niż kiedykolwiek tego, co wyobrażałem sobie dziesi
 
 ![Świat w roku 796 i model poznawczy mieszkańca nr 37802](overview.jpg)
 
-## Spójrz trochę na lewo od środka mapy
+### Co widzi mieszkaniec nr 37802?
 
-W roku **796** archiwum odnotowało **9078 mieszkańców**. Biała obwódka wskazuje mieszkańca **nr 37802**. Po prawej widać jego model poznawczy.
+Na mapie powyżej biały okrąg wskazuje jedną z 9078 osób. Ja widzę cały świat. Mieszkaniec dostaje tylko pomiary z własnego pola i czterech sąsiednich. Nazwy kierunków i współrzędne widzę tylko ja.
 
-<p align="center">
-  <img src="population.jpg" width="48%" alt="Osiem grup na mapie i zaznaczony mieszkaniec nr 37802">
-  <img src="memory.jpg" width="48%" alt="Skojarzenia w modelu poznawczym mieszkańca nr 37802">
-</p>
+![Pomiary z pięciu pól i wynik decyzji mieszkańca nr 37802](perception.jpg)
 
-Na mapie kolory rozróżniają osiem grup. W widoku 3D pokazują, jak zmienia się błąd prognozy po wykorzystaniu poznanej kategorii. Kształt mózgu ułatwia oglądanie powiązań w modelu.
+W ostatnim kroku roku 796 mieszkaniec pozostał na miejscu i zbierał zasoby. Przewidywał, że uzyska **9,8 jednostki energii**. Uzyskał **7**. Gdy następnym razem znajdzie się w podobnej sytuacji, czy ta różnica wpłynie na jego decyzję?
+
+### Dwie osoby, ten sam rok
+
+![Porównanie ośmiu cech zachowania mieszkańców nr 37802 i 30392](comparison.jpg)
+
+Mieszkańcy **nr 37802** i **nr 30392** równie często wybierali eksplorację (12,5%). Różnili się jednak tym, jak często korzystali ze skojarzeń przy podejmowaniu decyzji (0% i 27,1%). Wykres opisuje zachowanie obu osób w symulacji. Żeby wyjaśnić różnicę, trzeba zajrzeć do historii ich doświadczeń.
+
+### Zapis świata i pojedynczego mieszkańca
 
 | Rok 796 | Liczba |
 |---|---:|
