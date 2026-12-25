@@ -1,4 +1,4 @@
-# SYMBIOSIS · World 1
+# SYMBIOSIS · Observatory
 
 **Dziesięć lat od pytania do działającej symulacji świata**  
 Niezależne badania · Mieczysław Kusowski · [English](README.md)
@@ -18,6 +18,23 @@ Brakowało mi mocy obliczeniowej. Programy, do których miałem dostęp, były z
 ## Dwa lata temu zacząłem budować
 
 Zacząłem od prostych symulacji. Mogłem już obserwować spotkanie dwóch mieszkańców. Potem chciałem wrócić w to samo miejsce sto lat później, odnaleźć drogę, którą szli, i cofnąć się w czasie, żeby sprawdzić, skąd znają ją inni. Potrzebowałem historii świata, którą da się prześledzić zarówno z perspektywy całej populacji, jak i jednego życia.
+
+## Świat 0 · Działający prototyp
+
+W laboratorium mogę wrócić do roku zero i zobaczyć **1024 mieszkańców w 16 wyraźnie oddzielonych grupach**. Potem przesuwam czas o 11 600 lat i patrzę na tę samą linię brzegową.
+
+| Rok 0 | Rok 11 600 |
+|:---:|:---:|
+| ![Szesnaście skupisk na początku symulacji](world0-start.jpg) | ![Mieszkańcy rozproszeni na tej samej mapie](world0-11600.jpg) |
+| 1024 mieszkańców · 16 grup założycielskich · 0 budowli | 1203 mieszkańców · 6 z 16 grup nadal reprezentowanych · 2738 budowli |
+
+[Otwórz pełny widok laboratorium World 0 po angielsku](prototype.jpg)
+
+Kolor oznacza pochodzenie ustalane w linii jednego rodzica. Po prawej widać, że mieszkańcy różnych grup żyją blisko siebie. Czy się od siebie uczyli? Z samej mapy tego nie wyczytam. W laboratorium mogę poszukać konkretnego śladu. Czy ktoś w kolejnym pokoleniu skopiował wcześniejszy projekt i coś według niego zbudował?
+
+## Świat 1 · Od mapy do wspomnienia
+
+Z tego pytania wyrósł World 1. Obie symulacje działają niezależnie, a każda ma własny zegar i historię. Kolejny obraz pochodzi z roku 796 w World 1.
 
 Dziś w obserwatorium World 1 widzę zmieniające się środowisko, kolejne pokolenia mieszkańców i ich indywidualne wspomnienia. Mieszkańcy szukają zasobów, wymieniają sygnały, uczą się i mają potomstwo. Mogę otworzyć zapis wybranego roku, wskazać kropkę na mapie i zajrzeć do pamięci konkretnego mieszkańca.
 
