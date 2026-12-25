@@ -1,4 +1,4 @@
-# SYMBIOSIS · World 1
+# SYMBIOSIS · Observatory
 
 **Ten years from a question to a working world simulation**  
 Independent research by Mieczysław Kusowski · [Po polsku](README.pl.md)
@@ -18,6 +18,23 @@ I didn’t have enough computing power. The software I had access to was too slo
 ## Two years ago, I started building
 
 I began with simple simulations. I could watch two residents meet. Then I wanted to come back a hundred years later, find the route they had taken and work backwards to see how it had become familiar to others. That meant keeping a history I could explore at the scale of a whole population or a single life.
+
+## World 0 · The working prototype
+
+I can go back to year zero in the laboratory and see **1,024 residents in 16 distinct groups**. Then I can jump ahead 11,600 simulated years and look at the same coastline.
+
+| Year 0 | Year 11,600 |
+|:---:|:---:|
+| ![Sixteen clusters at the start](world0-start.jpg) | ![Residents spread across the same landscape](world0-11600.jpg) |
+| 1,024 residents · 16 founder groups · 0 structures | 1,203 residents · 6 founder groups still represented · 2,738 structures |
+
+[Open the full World 0 laboratory view in English](prototype.jpg)
+
+The colours track ancestry through one parent. On the right, residents from different groups live close together. Did they learn from one another? The map alone can’t tell me. In the laboratory I can look for a more specific trace, such as a design copied by a later generation and used to build something.
+
+## World 1 · From the map to a memory
+
+World 1 grew out of that research question. The two simulations run independently, each with its own clock and history. The next image comes from year 796 of World 1.
 
 Today, World 1 brings a changing environment, generations of residents and individual memories together in one observatory. Residents search for resources, exchange signals, learn and have offspring. I can open a saved year, choose a dot on the map and look at the experiences behind it.
 
