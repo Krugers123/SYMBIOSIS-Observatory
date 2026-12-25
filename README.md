@@ -3,17 +3,29 @@
 **Ten years from a question to a working world simulation**  
 Independent research by Mieczysław Kusowski · [Po polsku](README.pl.md)
 
-Ten years ago I started building simple simulations. The question that stayed with me is one I can now explore by following a single dot on a map.
+Ten years ago, I caught myself wondering what would happen if we could build a perfect simulation of our world.
 
-**Can something learned in one encounter survive both people who took part in it?**
+**If we could do it, couldn’t someone else have done it too? What if this keeps happening? What if someone built us?**
+
+For years, that was my way of looking at everyday life. I’d watch people learn from one another and wonder how much of what I was seeing had begun with someone long gone. I kept coming back to the same thought. What would it take to watch that whole story unfold from the beginning?
+
+## Where I got stuck
+
+I wanted to start at year zero and follow one generation after another. If someone discovered a better route to water, I wanted to see whether their grandchildren would still take it, even if they had no idea who found it.
+
+I didn’t have enough computing power. The software I had access to was too slow for the scale I had in mind. And even with a faster machine, I still needed algorithms that could model what an individual remembers and how that experience might change someone else’s decisions. I spent years turning those problems over.
+
+## Two years ago, I started building
+
+I began with simple simulations. I could watch two residents meet. Then I wanted to come back a hundred years later, find the route they had taken and work backwards to see how it had become familiar to others. That meant keeping a history I could explore at the scale of a whole population or a single life.
+
+Today, World 1 brings a changing environment, generations of residents and individual memories together in one observatory. Residents search for resources, exchange signals, learn and have offspring. I can open a saved year, choose a dot on the map and look at the experiences behind it.
+
+I feel closer than ever to the world I imagined ten years ago. A faithful simulation of our reality is still my ambition. What I can explore now is one part of that bigger question.
+
+**What carries over from one generation to the next, from year zero into a future I haven’t seen yet?**
 
 ![World 1 in year 796 with the population map and resident 37802 side by side](overview.jpg)
-
-## A world with a history
-
-In the early simulations I could watch what happened when individuals met. As the population grew, I wanted to follow the consequences of those meetings across generations. That meant being able to go back in time, pick out one individual and see what they had experienced.
-
-Today, World 1 connects a changing environment, a population of simulated residents and a record of individual experience. Residents search for resources, exchange signals, learn and have offspring. The observatory lets me revisit a saved year and move between the history of the population and the memories of one resident.
 
 ## Find the circle just west of the centre
 
@@ -43,3 +55,5 @@ Two residents take the same route. Did one learn it from the other, or did they 
 My next experiment would start from a saved moment just before a signal is sent. In one version the signal reaches its recipient. In the other it never arrives. I would compare the recipient’s next route, then follow where later generations settle. Repeating the experiment across different populations would tell me how often the difference persists.
 
 **How many generations later could we still detect the effect of that one encounter?**
+
+And sometimes, as I watch those dots move, I come back to my first question. What if one day someone in that world starts wondering whether they could build a world of their own?
