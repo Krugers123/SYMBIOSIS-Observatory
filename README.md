@@ -1,7 +1,14 @@
-# SYMBIOSIS · Observatory
+# SYMBIOSIS
 
-**Ten years from a question to a working world simulation**  
-Independent research by Mieczysław Kusowski · [Po polsku](README.pl.md)
+Independent research project by Mieczysław Kusowski · [Po polsku](README.pl.md)
+
+**What does one generation leave behind in the decisions of the next?**
+
+I build simulated worlds to explore how one individual’s experience might shape the lives of later generations. Starting at year zero, I follow residents as they search for resources, learn from one another and sometimes lose discoveries their ancestors made.
+
+In **World 0**, I can follow groups over thousands of years. In **World 1**, I can pause at a single decision and ask what a resident knew before making it.
+
+## Ten years from a question to a working world simulation
 
 Ten years ago, I caught myself wondering what would happen if we could build a perfect simulation of our world.
 
@@ -9,13 +16,13 @@ Ten years ago, I caught myself wondering what would happen if we could build a p
 
 For years, that was my way of looking at everyday life. I’d watch people learn from one another and wonder how much of what I was seeing had begun with someone long gone. I kept coming back to the same thought. What would it take to watch that whole story unfold from the beginning?
 
-## Where I got stuck
+### Where I got stuck
 
 I wanted to start at year zero and follow one generation after another. If someone discovered a better route to water, I wanted to see whether their grandchildren would still take it, even if they had no idea who found it.
 
 I didn’t have enough computing power. The software I had access to was too slow for the scale I had in mind. And even with a faster machine, I still needed algorithms that could model what an individual remembers and how that experience might change someone else’s decisions. I spent years turning those problems over.
 
-## Two years ago, I started building
+### Two years ago, I started building
 
 I began with simple simulations. I could watch two residents meet. Then I wanted to come back a hundred years later, find the route they had taken and work backwards to see how it had become familiar to others. That meant keeping a history I could explore at the scale of a whole population or a single life.
 
@@ -44,16 +51,21 @@ I feel closer than ever to the world I imagined ten years ago. A faithful simula
 
 ![World 1 in year 796 with the population map and resident 37802 side by side](overview.jpg)
 
-## Find the circle just west of the centre
+### What can resident #37802 see?
 
-In simulated year **796**, the archive records **9,078 residents**. The white circle on the map marks **#37802**. On the right you can see the same resident’s cognitive model.
+The white circle on the map above marks one of 9,078 residents. I can see the entire world. The resident receives readings from just five cells, the one they occupy and its four neighbours. The compass labels and coordinates are visible only to me.
 
-<p align="center">
-  <img src="population.jpg" width="48%" alt="Eight groups on the map with resident 37802 circled">
-  <img src="memory.jpg" width="48%" alt="Associations in the cognitive model of resident 37802">
-</p>
+![Five local readings and the outcome of resident 37802’s decision](perception.jpg)
 
-The coloured dots on the map identify eight groups. The colours in the 3D view have a different meaning. They show how prediction error changes when the model uses a learned category. The brain shape is a visual aid for exploring associations.
+On the last step of year 796, the resident stayed put and gathered resources. They expected **9.8 units of energy** and received **7**. The next time they encounter similar conditions, will that difference change their decision?
+
+### Two residents in the same year
+
+![Eight behavioural measures for residents 37802 and 30392](comparison.jpg)
+
+Residents **#37802** and **#30392** explored equally often (12.5%). Yet they differed in how often their choices drew on associations (0% and 27.1%, respectively). To understand why, I would need to look back through their individual histories.
+
+### The world and one resident in numbers
 
 | Year 796 | Recorded count |
 |---|---:|
